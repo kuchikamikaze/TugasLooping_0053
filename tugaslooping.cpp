@@ -61,6 +61,27 @@ void menu() {
 }
 
 int main() {
-    
+
     while (true) {
         menu();
+
+        switch (pilihan) {
+            case 1:
+                inputAngka();
+                tampilPrima();
+                break;
+
+            case 2:
+                inputAngka();
+                tampilFibonacci();
+                break;
+
+            case 0:
+                cout << "Program selesai. Terima kasih!" << endl;
+                return 0;
+
+            default:
+                cout << "Pilihan tidak valid!" << endl;
+        }
+    }
+}
