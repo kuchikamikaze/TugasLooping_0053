@@ -44,3 +44,9 @@ void tampilPrima() {
 }
 
 void tampilFibonacci() {
+    if (BilFib(n)) {
+        cout << n << " termasuk bilangan Fibonacci." << endl;
+    } else {
+        cout << n << " bukan bilangan Fibonacci." << endl;
+    }
+}
