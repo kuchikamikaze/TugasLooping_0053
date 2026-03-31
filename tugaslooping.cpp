@@ -29,3 +29,8 @@ bool BilFib(int n) {
     }
     return false;
 }
+
+void inputAngka() {
+    cout << "Masukkan angka: ";
+    cin >> n;
+}
