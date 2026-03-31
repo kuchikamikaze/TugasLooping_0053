@@ -36,3 +36,9 @@ void inputAngka() {
 }
 
 void tampilPrima() {
+    if (BilPri(n)) {
+        cout << n << " adalah bilangan prima." << endl;
+    } else {
+        cout << n << " bukan bilangan prima." << endl;
+    }
+}
