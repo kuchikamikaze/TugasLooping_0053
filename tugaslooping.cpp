@@ -18,3 +18,5 @@ bool BilPri(int n) {
 
 bool BilFib(int n) {
     int a = 0, b = 1, c = 0;
+
+    while (c <= n) {
