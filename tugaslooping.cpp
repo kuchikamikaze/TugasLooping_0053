@@ -50,3 +50,5 @@ void tampilFibonacci() {
         cout << n << " bukan bilangan Fibonacci." << endl;
     }
 }
+
+void menu() {
