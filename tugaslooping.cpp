@@ -34,3 +34,5 @@ void inputAngka() {
     cout << "Masukkan angka: ";
     cin >> n;
 }
+
+void tampilPrima() {
