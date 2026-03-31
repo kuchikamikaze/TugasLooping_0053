@@ -42,3 +42,5 @@ void tampilPrima() {
         cout << n << " bukan bilangan prima." << endl;
     }
 }
+
+void tampilFibonacci() {
