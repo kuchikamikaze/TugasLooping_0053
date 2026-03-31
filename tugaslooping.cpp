@@ -15,3 +15,5 @@ bool BilPri(int n) {
     }
     return true;
 }
+
+bool BilFib(int n) {
