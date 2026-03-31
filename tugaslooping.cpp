@@ -20,3 +20,6 @@ bool BilFib(int n) {
     int a = 0, b = 1, c = 0;
 
     while (c <= n) {
+        if (c == n) {
+            return true;
+        }
